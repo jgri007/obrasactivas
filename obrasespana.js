@@ -1,5 +1,5 @@
 ﻿// obras = Matriz con todos los datos de las obras en formato JSON
-// Fichero generado el 28/12/2026 a las 8:01:54
+// Fichero generado el 28/12/2026 a las 8:14:44
 const obras = [
 	{
 		estadooportunidad: "Pendiente",
@@ -8,7 +8,7 @@ const obras = [
 		provincia: "-",
 		poblacion: "-",
 		nviviendas: "99",
-		descripcion: "- Fecha Actualización Datos: 21/12/2026 9:23:27",
+		descripcion: "- Fecha Actualización Datos: 28/12/2026 8:02:23",
 		idobra: "0",
 		direccion: "-",
 		cp: "-",
@@ -18,7 +18,7 @@ const obras = [
 		inicio: "",
 		duracion: "",
 		finprevisto: "",
-		publicacion: "21/12/2026 9:23:27",
+		publicacion: "28/12/2026 8:02:23",
 		promotor: "-",
 		arquitectura: "-",
 		constructor: "-",
